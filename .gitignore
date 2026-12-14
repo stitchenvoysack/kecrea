@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+.venv/
+.env
+# your data and your runs stay local
+examples/sample_data/
+cases/*/out/
+data/
+*.parquet
+.DS_Store
